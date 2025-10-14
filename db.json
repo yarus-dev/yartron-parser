@@ -1,0 +1,2657 @@
+{
+  "categories": [
+    {
+      "name": "Arduino",
+      "url": "/cat2-arduino",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Arduino"
+    },
+    {
+      "name": "Контролери Arduino (original)",
+      "url": "/cat130-arduino-original-italiya",
+      "parent": "/cat2-arduino",
+      "subperent": null,
+      "fullname": "Arduino/Контролери Arduino (original)"
+    },
+    {
+      "name": "Контролери Arduino (Китай)",
+      "url": "/cat131-arduino-kitai",
+      "parent": "/cat2-arduino",
+      "subperent": null,
+      "fullname": "Arduino/Контролери Arduino (Китай)"
+    },
+    {
+      "name": "Контроллер Arduino LilyPad",
+      "url": "/cat403-kontroller-arduino-lilypad",
+      "parent": "/cat2-arduino",
+      "subperent": null,
+      "fullname": "Arduino/Контроллер Arduino LilyPad"
+    },
+    {
+      "name": "Arduino для розробників",
+      "url": "/cat212-arduino-dlya-razrabotchikov",
+      "parent": "/cat2-arduino",
+      "subperent": null,
+      "fullname": "Arduino/Arduino для розробників"
+    },
+    {
+      "name": "Плати розширень Arduino",
+      "url": "/cat3-plati-rozshiren-arduino",
+      "parent": "/cat2-arduino",
+      "subperent": null,
+      "fullname": "Arduino/Плати розширень Arduino"
+    },
+    {
+      "name": "Силові",
+      "url": "/cat83-silovie",
+      "parent": "/cat2-arduino",
+      "subparent": "/cat3-plati-rozshiren-arduino",
+      "fullname": "Плати розширень Arduino/Силові"
+    },
+    {
+      "name": "Комунікаційні",
+      "url": "/cat84-kommynikacionnie",
+      "parent": "/cat2-arduino",
+      "subparent": "/cat3-plati-rozshiren-arduino",
+      "fullname": "Плати розширень Arduino/Комунікаційні"
+    },
+    {
+      "name": "Прототипування",
+      "url": "/cat85-prototipirovanie",
+      "parent": "/cat2-arduino",
+      "subparent": "/cat3-plati-rozshiren-arduino",
+      "fullname": "Плати розширень Arduino/Прототипування"
+    },
+    {
+      "name": "Відображення інформації",
+      "url": "/cat86-otobrajenie-informacii",
+      "parent": "/cat2-arduino",
+      "subparent": "/cat3-plati-rozshiren-arduino",
+      "fullname": "Плати розширень Arduino/Відображення інформації"
+    },
+    {
+      "name": "Переферійні",
+      "url": "/cat87-periferiinie",
+      "parent": "/cat2-arduino",
+      "subparent": "/cat3-plati-rozshiren-arduino",
+      "fullname": "Плати розширень Arduino/Переферійні"
+    },
+    {
+      "name": "Audio, звук, голос, mp3",
+      "url": "/cat125-audio-zvyk-mp3",
+      "parent": "/cat2-arduino",
+      "subparent": "/cat3-plati-rozshiren-arduino",
+      "fullname": "Плати розширень Arduino/Audio, звук, голос, mp3"
+    },
+    {
+      "name": "Інші",
+      "url": "/cat88-prochie",
+      "parent": "/cat2-arduino",
+      "subparent": "/cat3-plati-rozshiren-arduino",
+      "fullname": "Плати розширень Arduino/Інші"
+    },
+    {
+      "name": "Корпуси для Arduino",
+      "url": "/cat132-korpysa-dlya-kontrollerov-arduino",
+      "parent": "/cat2-arduino",
+      "subperent": null,
+      "fullname": "Arduino/Корпуси для Arduino"
+    },
+    {
+      "name": "Набори Arduino KIT",
+      "url": "/cat133-nabori-na-osnove-kontrollera-arduino",
+      "parent": "/cat2-arduino",
+      "subperent": null,
+      "fullname": "Arduino/Набори Arduino KIT"
+    },
+    {
+      "name": "Raspberry Pi",
+      "url": "/cat5-raspberry-pi",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Raspberry Pi"
+    },
+    {
+      "name": "Raspberry Pi",
+      "url": "/cat76-raspberry-pi",
+      "parent": "/cat5-raspberry-pi",
+      "subperent": null,
+      "fullname": "Raspberry Pi/Raspberry Pi"
+    },
+    {
+      "name": "Міні-комп'ютери Raspberry Pi",
+      "url": "/cat398-mini-komputeri-raspberry-pi",
+      "parent": "/cat5-raspberry-pi",
+      "subparent": "/cat76-raspberry-pi",
+      "fullname": "Raspberry Pi/Міні-комп'ютери Raspberry Pi"
+    },
+    {
+      "name": "Дисплеї",
+      "url": "/cat74-displei",
+      "parent": "/cat5-raspberry-pi",
+      "subparent": "/cat76-raspberry-pi",
+      "fullname": "Raspberry Pi/Дисплеї"
+    },
+    {
+      "name": "Корпуси",
+      "url": "/cat73-korpysa",
+      "parent": "/cat5-raspberry-pi",
+      "subparent": "/cat76-raspberry-pi",
+      "fullname": "Raspberry Pi/Корпуси"
+    },
+    {
+      "name": "Охолодження",
+      "url": "/cat265-ohlajdenie",
+      "parent": "/cat5-raspberry-pi",
+      "subparent": "/cat76-raspberry-pi",
+      "fullname": "Raspberry Pi/Охолодження"
+    },
+    {
+      "name": "Периферія, розширення",
+      "url": "/cat75-periferiya-rozshirennya",
+      "parent": "/cat5-raspberry-pi",
+      "subparent": "/cat76-raspberry-pi",
+      "fullname": "Raspberry Pi/Периферія, розширення"
+    },
+    {
+      "name": "Модули силові",
+      "url": "/cat429-modyli-silovi",
+      "parent": "/cat5-raspberry-pi",
+      "subparent": "/cat76-raspberry-pi",
+      "fullname": "Raspberry Pi/Модули силові"
+    },
+    {
+      "name": "Модулі живлення",
+      "url": "/cat428-modyli-jivlennya",
+      "parent": "/cat5-raspberry-pi",
+      "subparent": "/cat76-raspberry-pi",
+      "fullname": "Raspberry Pi/Модулі живлення"
+    },
+    {
+      "name": "Блоки живлення для Raspberry",
+      "url": "/cat269-bloki-pitaniya-dlya-raspberry",
+      "parent": "/cat5-raspberry-pi",
+      "subparent": "/cat76-raspberry-pi",
+      "fullname": "Raspberry Pi/Блоки живлення для Raspberry"
+    },
+    {
+      "name": "Модулі WiFi та GSM",
+      "url": "/cat102-wifi-i-gsm",
+      "parent": "/cat5-raspberry-pi",
+      "subparent": "/cat76-raspberry-pi",
+      "fullname": "Raspberry Pi/Модулі WiFi та GSM"
+    },
+    {
+      "name": "Звук",
+      "url": "/cat216-zvyk",
+      "parent": "/cat5-raspberry-pi",
+      "subparent": "/cat76-raspberry-pi",
+      "fullname": "Raspberry Pi/Звук"
+    },
+    {
+      "name": "Raspberry Pi 400, Pi 500",
+      "url": "/cat392-raspberry-pi-400-pi-500",
+      "parent": "/cat5-raspberry-pi",
+      "subperent": null,
+      "fullname": "Raspberry Pi/Raspberry Pi 400, Pi 500"
+    },
+    {
+      "name": "Raspberry Pi Pico",
+      "url": "/cat386-raspberry-pi-pico",
+      "parent": "/cat5-raspberry-pi",
+      "subperent": null,
+      "fullname": "Raspberry Pi/Raspberry Pi Pico"
+    },
+    {
+      "name": "Контролери Raspberry Pi Pico",
+      "url": "/cat393-kontroleri-raspberry-pi-pico",
+      "parent": "/cat5-raspberry-pi",
+      "subparent": "/cat386-raspberry-pi-pico",
+      "fullname": "Raspberry Pi Pico/Контролери Raspberry Pi Pico"
+    },
+    {
+      "name": "Розширення Raspberry Pi Pico",
+      "url": "/cat394-rozshirennya-raspberry-pi-pico",
+      "parent": "/cat5-raspberry-pi",
+      "subparent": "/cat386-raspberry-pi-pico",
+      "fullname": "Raspberry Pi Pico/Розширення Raspberry Pi Pico"
+    },
+    {
+      "name": "Raspberry Pi Zero",
+      "url": "/cat395-raspberry-pi-zero",
+      "parent": "/cat5-raspberry-pi",
+      "subperent": null,
+      "fullname": "Raspberry Pi/Raspberry Pi Zero"
+    },
+    {
+      "name": "Compute Module 3",
+      "url": "/cat397-compute-module-3",
+      "parent": "/cat5-raspberry-pi",
+      "subperent": null,
+      "fullname": "Raspberry Pi/Compute Module 3"
+    },
+    {
+      "name": "Compute Module 4",
+      "url": "/cat396-compute-module-4",
+      "parent": "/cat5-raspberry-pi",
+      "subperent": null,
+      "fullname": "Raspberry Pi/Compute Module 4"
+    },
+    {
+      "name": "Compute Module 5",
+      "url": "/cat427-compute-module-5",
+      "parent": "/cat5-raspberry-pi",
+      "subperent": null,
+      "fullname": "Raspberry Pi/Compute Module 5"
+    },
+    {
+      "name": "Raspberry Pi KIT",
+      "url": "/cat245-raspberry-pi-kit",
+      "parent": "/cat5-raspberry-pi",
+      "subperent": null,
+      "fullname": "Raspberry Pi/Raspberry Pi KIT"
+    },
+    {
+      "name": "Міні-комп'ютери",
+      "url": "/cat15-mini-komputeri",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Міні-комп'ютери"
+    },
+    {
+      "name": "NVIDIA",
+      "url": "/cat275-nvidia",
+      "parent": "/cat15-mini-komputeri",
+      "subperent": null,
+      "fullname": "Міні-комп'ютери/NVIDIA"
+    },
+    {
+      "name": "Coral",
+      "url": "/cat423-coral",
+      "parent": "/cat15-mini-komputeri",
+      "subperent": null,
+      "fullname": "Міні-комп'ютери/Coral"
+    },
+    {
+      "name": "Orange Pi",
+      "url": "/cat69-orange-pi",
+      "parent": "/cat15-mini-komputeri",
+      "subperent": null,
+      "fullname": "Міні-комп'ютери/Orange Pi"
+    },
+    {
+      "name": "LattePanda",
+      "url": "/cat180-lattepanda",
+      "parent": "/cat15-mini-komputeri",
+      "subperent": null,
+      "fullname": "Міні-комп'ютери/LattePanda"
+    },
+    {
+      "name": "Odroid",
+      "url": "/cat104-odroid",
+      "parent": "/cat15-mini-komputeri",
+      "subperent": null,
+      "fullname": "Міні-комп'ютери/Odroid"
+    },
+    {
+      "name": "BeagleBone",
+      "url": "/cat208-beaglebone",
+      "parent": "/cat15-mini-komputeri",
+      "subperent": null,
+      "fullname": "Міні-комп'ютери/BeagleBone"
+    },
+    {
+      "name": "FriendlyARM",
+      "url": "/cat118-friendlyarm",
+      "parent": "/cat15-mini-komputeri",
+      "subperent": null,
+      "fullname": "Міні-комп'ютери/FriendlyARM"
+    },
+    {
+      "name": "Luckfox",
+      "url": "/cat434-luckfox",
+      "parent": "/cat15-mini-komputeri",
+      "subperent": null,
+      "fullname": "Міні-комп'ютери/Luckfox"
+    },
+    {
+      "name": "Відеокамери",
+      "url": "/cat103-video",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Відеокамери"
+    },
+    {
+      "name": "Відеокамери",
+      "url": "/cat453-videokameri",
+      "parent": "/cat103-video",
+      "subperent": null,
+      "fullname": "Відеокамери/Відеокамери"
+    },
+    {
+      "name": "Телеоб'єктиви",
+      "url": "/cat455-teleobktivi",
+      "parent": "/cat103-video",
+      "subperent": null,
+      "fullname": "Відеокамери/Телеоб'єктиви"
+    },
+    {
+      "name": "Шлейфи, адаптори",
+      "url": "/cat454-shleifi-adaptori",
+      "parent": "/cat103-video",
+      "subperent": null,
+      "fullname": "Відеокамери/Шлейфи, адаптори"
+    },
+    {
+      "name": "Інше",
+      "url": "/cat456-inshe",
+      "parent": "/cat103-video",
+      "subperent": null,
+      "fullname": "Відеокамери/Інше"
+    },
+    {
+      "name": "Засоби розробки, програматори",
+      "url": "/cat12-sredstva-razrabotki-programmatori",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Засоби розробки, програматори"
+    },
+    {
+      "name": "AVR",
+      "url": "/cat215-avr",
+      "parent": "/cat12-sredstva-razrabotki-programmatori",
+      "subperent": null,
+      "fullname": "Засоби розробки, програматори/AVR"
+    },
+    {
+      "name": "BBC micro:bit",
+      "url": "/cat222-bbc-microbit",
+      "parent": "/cat12-sredstva-razrabotki-programmatori",
+      "subperent": null,
+      "fullname": "Засоби розробки, програматори/BBC micro:bit"
+    },
+    {
+      "name": "M5Stack",
+      "url": "/cat431-m5stack",
+      "parent": "/cat12-sredstva-razrabotki-programmatori",
+      "subperent": null,
+      "fullname": "Засоби розробки, програматори/M5Stack"
+    },
+    {
+      "name": "Програматори",
+      "url": "/cat34-rogrammatoriiotladchiki",
+      "parent": "/cat12-sredstva-razrabotki-programmatori",
+      "subperent": null,
+      "fullname": "Засоби розробки, програматори/Програматори"
+    },
+    {
+      "name": "STM32 Discovery",
+      "url": "/cat89-stm32-discovery",
+      "parent": "/cat12-sredstva-razrabotki-programmatori",
+      "subperent": null,
+      "fullname": "Засоби розробки, програматори/STM32 Discovery"
+    },
+    {
+      "name": "STM32 Nucleo",
+      "url": "/cat148-stm32-nucleo",
+      "parent": "/cat12-sredstva-razrabotki-programmatori",
+      "subperent": null,
+      "fullname": "Засоби розробки, програматори/STM32 Nucleo"
+    },
+    {
+      "name": "STM8, STM32",
+      "url": "/cat99-stm32",
+      "parent": "/cat12-sredstva-razrabotki-programmatori",
+      "subperent": null,
+      "fullname": "Засоби розробки, програматори/STM8, STM32"
+    },
+    {
+      "name": "ESP8266, ESP32",
+      "url": "/cat122-esp8266",
+      "parent": "/cat12-sredstva-razrabotki-programmatori",
+      "subperent": null,
+      "fullname": "Засоби розробки, програматори/ESP8266, ESP32"
+    },
+    {
+      "name": "XIAO",
+      "url": "/cat388-xiao",
+      "parent": "/cat12-sredstva-razrabotki-programmatori",
+      "subperent": null,
+      "fullname": "Засоби розробки, програматори/XIAO"
+    },
+    {
+      "name": "FPGA",
+      "url": "/cat149-fpga",
+      "parent": "/cat12-sredstva-razrabotki-programmatori",
+      "subperent": null,
+      "fullname": "Засоби розробки, програматори/FPGA"
+    },
+    {
+      "name": "Teensy",
+      "url": "/cat150-teensy",
+      "parent": "/cat12-sredstva-razrabotki-programmatori",
+      "subperent": null,
+      "fullname": "Засоби розробки, програматори/Teensy"
+    },
+    {
+      "name": "Bluetooth",
+      "url": "/cat293-bluetooth",
+      "parent": "/cat12-sredstva-razrabotki-programmatori",
+      "subperent": null,
+      "fullname": "Засоби розробки, програматори/Bluetooth"
+    },
+    {
+      "name": "LoRa",
+      "url": "/cat219-lora",
+      "parent": "/cat12-sredstva-razrabotki-programmatori",
+      "subperent": null,
+      "fullname": "Засоби розробки, програматори/LoRa"
+    },
+    {
+      "name": "Інше",
+      "url": "/cat114-prochie",
+      "parent": "/cat12-sredstva-razrabotki-programmatori",
+      "subperent": null,
+      "fullname": "Засоби розробки, програматори/Інше"
+    },
+    {
+      "name": "Texas Instruments",
+      "url": "/cat218-texas-instruments",
+      "parent": "/cat12-sredstva-razrabotki-programmatori",
+      "subperent": null,
+      "fullname": "Засоби розробки, програматори/Texas Instruments"
+    },
+    {
+      "name": "Карти пам'яті SD, Флешки",
+      "url": "/cat327-karti-pamyati-sd",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Карти пам'яті SD, Флешки"
+    },
+    {
+      "name": "Набори (DIY Kits), конструктори",
+      "url": "/cat56-nabori",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Набори (DIY Kits), конструктори"
+    },
+    {
+      "name": "Освітні STEM набори",
+      "url": "/cat383-osvitni-stem-nabori",
+      "parent": "/cat56-nabori",
+      "subperent": null,
+      "fullname": "Набори (DIY Kits), конструктори/Освітні STEM набори"
+    },
+    {
+      "name": "Arduino",
+      "url": "/cat110-obrazovatelnie-stem-nabori-arduino",
+      "parent": "/cat56-nabori",
+      "subparent": "/cat383-osvitni-stem-nabori",
+      "fullname": "Освітні STEM набори/Arduino"
+    },
+    {
+      "name": "Raspberry Pi",
+      "url": "/cat244-obrazovatelnie-nabori-raspberry-pi",
+      "parent": "/cat56-nabori",
+      "subparent": "/cat383-osvitni-stem-nabori",
+      "fullname": "Освітні STEM набори/Raspberry Pi"
+    },
+    {
+      "name": "Micro:bit",
+      "url": "/cat224-obrazovatelnie-stem-nabori-microbit",
+      "parent": "/cat56-nabori",
+      "subparent": "/cat383-osvitni-stem-nabori",
+      "fullname": "Освітні STEM набори/Micro:bit"
+    },
+    {
+      "name": "Розумний Дім, Природа",
+      "url": "/cat247-nabori-arduino-ymnii-dom-priroda",
+      "parent": "/cat56-nabori",
+      "subparent": "/cat383-osvitni-stem-nabori",
+      "fullname": "Освітні STEM набори/Розумний Дім, Природа"
+    },
+    {
+      "name": "ESP32",
+      "url": "/cat446-esp32",
+      "parent": "/cat56-nabori",
+      "subparent": "/cat383-osvitni-stem-nabori",
+      "fullname": "Освітні STEM набори/ESP32"
+    },
+    {
+      "name": "STEM-конструктори",
+      "url": "/cat361-stem-konstryktori",
+      "parent": "/cat56-nabori",
+      "subparent": "/cat383-osvitni-stem-nabori",
+      "fullname": "Освітні STEM набори/STEM-конструктори"
+    },
+    {
+      "name": "\"Практична електроніка\"",
+      "url": "/cat163-seriya-prakticheskaya-elektronika",
+      "parent": "/cat56-nabori",
+      "subperent": null,
+      "fullname": "Набори (DIY Kits), конструктори/\"Практична електроніка\""
+    },
+    {
+      "name": "Радіоконструктори",
+      "url": "/cat287-radiokonstryktori",
+      "parent": "/cat56-nabori",
+      "subperent": null,
+      "fullname": "Набори (DIY Kits), конструктори/Радіоконструктори"
+    },
+    {
+      "name": "Конструктори \"Зроби сам\"",
+      "url": "/cat112-nabori-sdelai-sam",
+      "parent": "/cat56-nabori",
+      "subperent": null,
+      "fullname": "Набори (DIY Kits), конструктори/Конструктори \"Зроби сам\""
+    },
+    {
+      "name": "STEM конструктори DOKA",
+      "url": "/cat432-stem-konstryktori-doka",
+      "parent": "/cat56-nabori",
+      "subperent": null,
+      "fullname": "Набори (DIY Kits), конструктори/STEM конструктори DOKA"
+    },
+    {
+      "name": "Набори радіодеталей",
+      "url": "/cat111-nabori-radiodetalei",
+      "parent": "/cat56-nabori",
+      "subperent": null,
+      "fullname": "Набори (DIY Kits), конструктори/Набори радіодеталей"
+    },
+    {
+      "name": "Набори компонентів",
+      "url": "/cat113-nabori-komponentov",
+      "parent": "/cat56-nabori",
+      "subperent": null,
+      "fullname": "Набори (DIY Kits), конструктори/Набори компонентів"
+    },
+    {
+      "name": "RF, Wi-Fi, ESP, Bluetooth, GSM, GPS, FM, XBee",
+      "url": "/cat66-rf-wi-fi-bluetooth-gsm-gps-fm-xbee",
+      "parent": null,
+      "subparent": null,
+      "fullname": "RF, Wi-Fi, ESP, Bluetooth, GSM, GPS, FM, XBee"
+    },
+    {
+      "name": "Антени",
+      "url": "/cat370-antenni",
+      "parent": "/cat66-rf-wi-fi-bluetooth-gsm-gps-fm-xbee",
+      "subperent": null,
+      "fullname": "RF, Wi-Fi, ESP, Bluetooth, GSM, GPS, FM, XBee/Антени"
+    },
+    {
+      "name": "RFID, NFC",
+      "url": "/cat95-rfid",
+      "parent": "/cat66-rf-wi-fi-bluetooth-gsm-gps-fm-xbee",
+      "subperent": null,
+      "fullname": "RF, Wi-Fi, ESP, Bluetooth, GSM, GPS, FM, XBee/RFID, NFC"
+    },
+    {
+      "name": "Wi-Fi ESP8266, ESP32",
+      "url": "/cat126-wi-fi-esp8266",
+      "parent": "/cat66-rf-wi-fi-bluetooth-gsm-gps-fm-xbee",
+      "subperent": null,
+      "fullname": "RF, Wi-Fi, ESP, Bluetooth, GSM, GPS, FM, XBee/Wi-Fi ESP8266, ESP32"
+    },
+    {
+      "name": "Wi-Fi",
+      "url": "/cat96-wi-fi",
+      "parent": "/cat66-rf-wi-fi-bluetooth-gsm-gps-fm-xbee",
+      "subperent": null,
+      "fullname": "RF, Wi-Fi, ESP, Bluetooth, GSM, GPS, FM, XBee/Wi-Fi"
+    },
+    {
+      "name": "GSM, GPRS",
+      "url": "/cat119-gsm-gprs",
+      "parent": "/cat66-rf-wi-fi-bluetooth-gsm-gps-fm-xbee",
+      "subperent": null,
+      "fullname": "RF, Wi-Fi, ESP, Bluetooth, GSM, GPS, FM, XBee/GSM, GPRS"
+    },
+    {
+      "name": "Bluetooth",
+      "url": "/cat97-bluetooth",
+      "parent": "/cat66-rf-wi-fi-bluetooth-gsm-gps-fm-xbee",
+      "subperent": null,
+      "fullname": "RF, Wi-Fi, ESP, Bluetooth, GSM, GPS, FM, XBee/Bluetooth"
+    },
+    {
+      "name": "Радіомодулі",
+      "url": "/cat98-radiomodyli",
+      "parent": "/cat66-rf-wi-fi-bluetooth-gsm-gps-fm-xbee",
+      "subperent": null,
+      "fullname": "RF, Wi-Fi, ESP, Bluetooth, GSM, GPS, FM, XBee/Радіомодулі"
+    },
+    {
+      "name": "XBee та інші *Bee",
+      "url": "/cat115-xbee-i-drygie-bee",
+      "parent": "/cat66-rf-wi-fi-bluetooth-gsm-gps-fm-xbee",
+      "subperent": null,
+      "fullname": "RF, Wi-Fi, ESP, Bluetooth, GSM, GPS, FM, XBee/XBee та інші *Bee"
+    },
+    {
+      "name": "GPS",
+      "url": "/cat120-gps",
+      "parent": "/cat66-rf-wi-fi-bluetooth-gsm-gps-fm-xbee",
+      "subperent": null,
+      "fullname": "RF, Wi-Fi, ESP, Bluetooth, GSM, GPS, FM, XBee/GPS"
+    },
+    {
+      "name": "FM",
+      "url": "/cat162-fm",
+      "parent": "/cat66-rf-wi-fi-bluetooth-gsm-gps-fm-xbee",
+      "subperent": null,
+      "fullname": "RF, Wi-Fi, ESP, Bluetooth, GSM, GPS, FM, XBee/FM"
+    },
+    {
+      "name": "SONOFF Розумний будинок",
+      "url": "/cat193-sonoff-ymnii-dom",
+      "parent": null,
+      "subparent": null,
+      "fullname": "SONOFF Розумний будинок"
+    },
+    {
+      "name": "Wi-Fi вимикачі",
+      "url": "/cat239-wi-fi-vikluchateli",
+      "parent": "/cat193-sonoff-ymnii-dom",
+      "subperent": null,
+      "fullname": "SONOFF Розумний будинок/Wi-Fi вимикачі"
+    },
+    {
+      "name": "Wi-Fi розумні розетки",
+      "url": "/cat241-wi-fi-ymnie-rozetki",
+      "parent": "/cat193-sonoff-ymnii-dom",
+      "subperent": null,
+      "fullname": "SONOFF Розумний будинок/Wi-Fi розумні розетки"
+    },
+    {
+      "name": "Wi-Fi освітлення",
+      "url": "/cat242-wi-fi-osveshhenie",
+      "parent": "/cat193-sonoff-ymnii-dom",
+      "subperent": null,
+      "fullname": "SONOFF Розумний будинок/Wi-Fi освітлення"
+    },
+    {
+      "name": "Датчики",
+      "url": "/cat243-datchiki",
+      "parent": "/cat193-sonoff-ymnii-dom",
+      "subperent": null,
+      "fullname": "SONOFF Розумний будинок/Датчики"
+    },
+    {
+      "name": "Wi-Fi камери",
+      "url": "/cat283-wi-fi-kameri",
+      "parent": "/cat193-sonoff-ymnii-dom",
+      "subperent": null,
+      "fullname": "SONOFF Розумний будинок/Wi-Fi камери"
+    },
+    {
+      "name": "Корпуси",
+      "url": "/cat267-sonoff-korpysa",
+      "parent": "/cat193-sonoff-ymnii-dom",
+      "subperent": null,
+      "fullname": "SONOFF Розумний будинок/Корпуси"
+    },
+    {
+      "name": "Дисплеї",
+      "url": "/cat14-displei",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Дисплеї"
+    },
+    {
+      "name": "TFT дисплеї (HDMI)",
+      "url": "/cat121-tft-displei-hdmi",
+      "parent": "/cat14-displei",
+      "subperent": null,
+      "fullname": "Дисплеї/TFT дисплеї (HDMI)"
+    },
+    {
+      "name": "TFT дисплеї в корпусі (HDMI, VGA, AV)",
+      "url": "/cat281-tft-displei-v-korpyse-hdmi-vga-av",
+      "parent": "/cat14-displei",
+      "subperent": null,
+      "fullname": "Дисплеї/TFT дисплеї в корпусі (HDMI, VGA, AV)"
+    },
+    {
+      "name": "TFT дисплеї (модулі, шилди)",
+      "url": "/cat29-displei",
+      "parent": "/cat14-displei",
+      "subperent": null,
+      "fullname": "Дисплеї/TFT дисплеї (модулі, шилди)"
+    },
+    {
+      "name": "TFT HMI панелі NEXTION",
+      "url": "/cat123-tft-hmi-paneli-nextion",
+      "parent": "/cat14-displei",
+      "subperent": null,
+      "fullname": "Дисплеї/TFT HMI панелі NEXTION"
+    },
+    {
+      "name": "TFT HMI панелі Elecrow",
+      "url": "/cat419-tft-hmi-paneli-elecrow",
+      "parent": "/cat14-displei",
+      "subperent": null,
+      "fullname": "Дисплеї/TFT HMI панелі Elecrow"
+    },
+    {
+      "name": "ESP32 HMI Display",
+      "url": "/cat424-esp32-hmi-display",
+      "parent": "/cat14-displei",
+      "subparent": "/cat419-tft-hmi-paneli-elecrow",
+      "fullname": "TFT HMI панелі Elecrow/ESP32 HMI Display"
+    },
+    {
+      "name": "Pico HMI Display",
+      "url": "/cat425-pico-hmi-display",
+      "parent": "/cat14-displei",
+      "subparent": "/cat419-tft-hmi-paneli-elecrow",
+      "fullname": "TFT HMI панелі Elecrow/Pico HMI Display"
+    },
+    {
+      "name": "TFT HMI панелі Waveshare",
+      "url": "/cat439-tft-hmi-paneli-waveshare",
+      "parent": "/cat14-displei",
+      "subperent": null,
+      "fullname": "Дисплеї/TFT HMI панелі Waveshare"
+    },
+    {
+      "name": "LCD дисплеї",
+      "url": "/cat31-displei",
+      "parent": "/cat14-displei",
+      "subperent": null,
+      "fullname": "Дисплеї/LCD дисплеї"
+    },
+    {
+      "name": "OLED дисплеї",
+      "url": "/cat82-oled-displei",
+      "parent": "/cat14-displei",
+      "subperent": null,
+      "fullname": "Дисплеї/OLED дисплеї"
+    },
+    {
+      "name": "E-Ink (електронне чорнило)",
+      "url": "/cat292-e-ink",
+      "parent": "/cat14-displei",
+      "subperent": null,
+      "fullname": "Дисплеї/E-Ink (електронне чорнило)"
+    },
+    {
+      "name": "Звук, mp3",
+      "url": "/cat343-zvyk-mp3",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Звук, mp3"
+    },
+    {
+      "name": "Відтворення",
+      "url": "/cat345-vosproizvedenie",
+      "parent": "/cat343-zvyk-mp3",
+      "subperent": null,
+      "fullname": "Звук, mp3/Відтворення"
+    },
+    {
+      "name": "Запис",
+      "url": "/cat344-zapis",
+      "parent": "/cat343-zvyk-mp3",
+      "subperent": null,
+      "fullname": "Звук, mp3/Запис"
+    },
+    {
+      "name": "Підсилювання",
+      "url": "/cat342-ysilenie",
+      "parent": "/cat343-zvyk-mp3",
+      "subperent": null,
+      "fullname": "Звук, mp3/Підсилювання"
+    },
+    {
+      "name": "Динаміки",
+      "url": "/cat338-dinamiki",
+      "parent": "/cat343-zvyk-mp3",
+      "subperent": null,
+      "fullname": "Звук, mp3/Динаміки"
+    },
+    {
+      "name": "Мікрофони",
+      "url": "/cat339-mikrofoni",
+      "parent": "/cat343-zvyk-mp3",
+      "subperent": null,
+      "fullname": "Звук, mp3/Мікрофони"
+    },
+    {
+      "name": "Датчики",
+      "url": "/cat6-atchiki",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Датчики"
+    },
+    {
+      "name": "Звук, ультразвук",
+      "url": "/cat78-zvyk-yltrazvyk",
+      "parent": "/cat6-atchiki",
+      "subperent": null,
+      "fullname": "Датчики/Звук, ультразвук"
+    },
+    {
+      "name": "Освітлення, ІЧ, вогонь, ультрафіолет",
+      "url": "/cat77-osveshhenie-ik-ogon-yltrafiolet",
+      "parent": "/cat6-atchiki",
+      "subperent": null,
+      "fullname": "Датчики/Освітлення, ІЧ, вогонь, ультрафіолет"
+    },
+    {
+      "name": "Рух,  відстань",
+      "url": "/cat321-dvijenie-rasstoyanie",
+      "parent": "/cat6-atchiki",
+      "subperent": null,
+      "fullname": "Датчики/Рух,  відстань"
+    },
+    {
+      "name": "Температура, вологість",
+      "url": "/cat38-emperatyravlajnost",
+      "parent": "/cat6-atchiki",
+      "subperent": null,
+      "fullname": "Датчики/Температура, вологість"
+    },
+    {
+      "name": "Акселерометри, гіроскопи",
+      "url": "/cat37-kselerometrigiroskopi",
+      "parent": "/cat6-atchiki",
+      "subperent": null,
+      "fullname": "Датчики/Акселерометри, гіроскопи"
+    },
+    {
+      "name": "Напруга, струм",
+      "url": "/cat80-napryga-strym",
+      "parent": "/cat6-atchiki",
+      "subperent": null,
+      "fullname": "Датчики/Напруга, струм"
+    },
+    {
+      "name": "Газ, дим, пил, повітря",
+      "url": "/cat79-gaz-dim-pil-povitrya",
+      "parent": "/cat6-atchiki",
+      "subperent": null,
+      "fullname": "Датчики/Газ, дим, пил, повітря"
+    },
+    {
+      "name": "Тиск",
+      "url": "/cat320-davlenie",
+      "parent": "/cat6-atchiki",
+      "subperent": null,
+      "fullname": "Датчики/Тиск"
+    },
+    {
+      "name": "Для рідини",
+      "url": "/cat36-dlya-jidkostei",
+      "parent": "/cat6-atchiki",
+      "subperent": null,
+      "fullname": "Датчики/Для рідини"
+    },
+    {
+      "name": "Ph, хімічний аналіз",
+      "url": "/cat319-datchiki-ph-himicheskii-analiz",
+      "parent": "/cat6-atchiki",
+      "subperent": null,
+      "fullname": "Датчики/Ph, хімічний аналіз"
+    },
+    {
+      "name": "Радіація",
+      "url": "/cat400-radiaciya",
+      "parent": "/cat6-atchiki",
+      "subperent": null,
+      "fullname": "Датчики/Радіація"
+    },
+    {
+      "name": "Механічний вплив",
+      "url": "/cat147-mehanicheskie-vozdeistviya",
+      "parent": "/cat6-atchiki",
+      "subperent": null,
+      "fullname": "Датчики/Механічний вплив"
+    },
+    {
+      "name": "Індуктивні датчики",
+      "url": "/cat195-indyktivnie-datchiki",
+      "parent": "/cat6-atchiki",
+      "subperent": null,
+      "fullname": "Датчики/Індуктивні датчики"
+    },
+    {
+      "name": "Магнітне поле",
+      "url": "/cat322-magnitnoe-pole",
+      "parent": "/cat6-atchiki",
+      "subperent": null,
+      "fullname": "Датчики/Магнітне поле"
+    },
+    {
+      "name": "Медицина, здоров'я",
+      "url": "/cat331-medicina-zdorove",
+      "parent": "/cat6-atchiki",
+      "subperent": null,
+      "fullname": "Датчики/Медицина, здоров'я"
+    },
+    {
+      "name": "Інше",
+      "url": "/cat81-prochee",
+      "parent": "/cat6-atchiki",
+      "subperent": null,
+      "fullname": "Датчики/Інше"
+    },
+    {
+      "name": "Робототехніка",
+      "url": "/cat9-robototehnika",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Робототехніка"
+    },
+    {
+      "name": "Роботи на колесах",
+      "url": "/cat20-roboti",
+      "parent": "/cat9-robototehnika",
+      "subperent": null,
+      "fullname": "Робототехніка/Роботи на колесах"
+    },
+    {
+      "name": "Роботи  гусеничні",
+      "url": "/cat249-roboti-gysenichnie",
+      "parent": "/cat9-robototehnika",
+      "subperent": null,
+      "fullname": "Робототехніка/Роботи  гусеничні"
+    },
+    {
+      "name": "Роботи крокуючі",
+      "url": "/cat250-roboti-shagaushhie",
+      "parent": "/cat9-robototehnika",
+      "subperent": null,
+      "fullname": "Робототехніка/Роботи крокуючі"
+    },
+    {
+      "name": "Роботи-маніпулятори",
+      "url": "/cat232-roboti-manipylyatori",
+      "parent": "/cat9-robototehnika",
+      "subperent": null,
+      "fullname": "Робототехніка/Роботи-маніпулятори"
+    },
+    {
+      "name": "Робо-платформи",
+      "url": "/cat223-robo-platformi-shassi",
+      "parent": "/cat9-robototehnika",
+      "subperent": null,
+      "fullname": "Робототехніка/Робо-платформи"
+    },
+    {
+      "name": "Міжплатні стійки",
+      "url": "/cat273-mejplatnie-stoiki",
+      "parent": "/cat9-robototehnika",
+      "subperent": null,
+      "fullname": "Робототехніка/Міжплатні стійки"
+    },
+    {
+      "name": "Шестерні, пассіки, втулки, кронштейни",
+      "url": "/cat274-shesterni-passiki-vtylki-kronshteini",
+      "parent": "/cat9-robototehnika",
+      "subperent": null,
+      "fullname": "Робототехніка/Шестерні, пассіки, втулки, кронштейни"
+    },
+    {
+      "name": "Колеса",
+      "url": "/cat280-kolesa",
+      "parent": "/cat9-robototehnika",
+      "subperent": null,
+      "fullname": "Робототехніка/Колеса"
+    },
+    {
+      "name": "Інше",
+      "url": "/cat24-rochee",
+      "parent": "/cat9-robototehnika",
+      "subperent": null,
+      "fullname": "Робототехніка/Інше"
+    },
+    {
+      "name": "Двигуни, драйвери",
+      "url": "/cat261-motori-shagovie-dvigateli-servoprivodi-draivera",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Двигуни, драйвери"
+    },
+    {
+      "name": "Сервомотори",
+      "url": "/cat21-servoprivodi",
+      "parent": "/cat261-motori-shagovie-dvigateli-servoprivodi-draivera",
+      "subperent": null,
+      "fullname": "Двигуни, драйвери/Сервомотори"
+    },
+    {
+      "name": "Крокові двигуни",
+      "url": "/cat22-hagoviedvigateli",
+      "parent": "/cat261-motori-shagovie-dvigateli-servoprivodi-draivera",
+      "subperent": null,
+      "fullname": "Двигуни, драйвери/Крокові двигуни"
+    },
+    {
+      "name": "Лінійні приводи актуатори",
+      "url": "/cat348-lineinie-privodi-aktyatori",
+      "parent": "/cat261-motori-shagovie-dvigateli-servoprivodi-draivera",
+      "subperent": null,
+      "fullname": "Двигуни, драйвери/Лінійні приводи актуатори"
+    },
+    {
+      "name": "Мотори",
+      "url": "/cat72-motori",
+      "parent": "/cat261-motori-shagovie-dvigateli-servoprivodi-draivera",
+      "subperent": null,
+      "fullname": "Двигуни, драйвери/Мотори"
+    },
+    {
+      "name": "Мотори для авіа-моделей",
+      "url": "/cat263-motori-dlya-avia-modelei",
+      "parent": "/cat261-motori-shagovie-dvigateli-servoprivodi-draivera",
+      "subperent": null,
+      "fullname": "Двигуни, драйвери/Мотори для авіа-моделей"
+    },
+    {
+      "name": "Драйвери та контролери",
+      "url": "/cat23-raiveri",
+      "parent": "/cat261-motori-shagovie-dvigateli-servoprivodi-draivera",
+      "subperent": null,
+      "fullname": "Двигуни, драйвери/Драйвери та контролери"
+    },
+    {
+      "name": "Подовжувачі серво",
+      "url": "/cat415-podovjyvachi-servo",
+      "parent": "/cat261-motori-shagovie-dvigateli-servoprivodi-draivera",
+      "subperent": null,
+      "fullname": "Двигуни, драйвери/Подовжувачі серво"
+    },
+    {
+      "name": "Інше",
+      "url": "/cat262-prochee",
+      "parent": "/cat261-motori-shagovie-dvigateli-servoprivodi-draivera",
+      "subperent": null,
+      "fullname": "Двигуни, драйвери/Інше"
+    },
+    {
+      "name": "Насоси, помпи, електромагнітні клапани",
+      "url": "/cat298-nasosi-pompi-elektromagnitnie-klapani",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Насоси, помпи, електромагнітні клапани"
+    },
+    {
+      "name": "Кабелі, дроти, перехідники, шнури живлення, хаби",
+      "url": "/cat4-kabeli-provoda-perehodniki-shnyri-pitaniya-habi",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Кабелі, дроти, перехідники, шнури живлення, хаби"
+    },
+    {
+      "name": "Кабелі USB Power Delivery",
+      "url": "/cat391-kabeli-usb-power-delivery",
+      "parent": "/cat4-kabeli-provoda-perehodniki-shnyri-pitaniya-habi",
+      "subperent": null,
+      "fullname": "Кабелі, дроти, перехідники, шнури живлення, хаби/Кабелі USB Power Delivery"
+    },
+    {
+      "name": "Кабелі живлення DC",
+      "url": "/cat401-kabeli-jivlennya-dc",
+      "parent": "/cat4-kabeli-provoda-perehodniki-shnyri-pitaniya-habi",
+      "subperent": null,
+      "fullname": "Кабелі, дроти, перехідники, шнури живлення, хаби/Кабелі живлення DC"
+    },
+    {
+      "name": "Аудіокабелі",
+      "url": "/cat433-aydiokabeli",
+      "parent": "/cat4-kabeli-provoda-perehodniki-shnyri-pitaniya-habi",
+      "subperent": null,
+      "fullname": "Кабелі, дроти, перехідники, шнури живлення, хаби/Аудіокабелі"
+    },
+    {
+      "name": "Дроти монтажні, кабелі",
+      "url": "/cat191-provoda-montajnie-kabeli",
+      "parent": "/cat4-kabeli-provoda-perehodniki-shnyri-pitaniya-habi",
+      "subperent": null,
+      "fullname": "Кабелі, дроти, перехідники, шнури живлення, хаби/Дроти монтажні, кабелі"
+    },
+    {
+      "name": "Кабель AWG",
+      "url": "/cat291-kabel-awg",
+      "parent": "/cat4-kabeli-provoda-perehodniki-shnyri-pitaniya-habi",
+      "subperent": null,
+      "fullname": "Кабелі, дроти, перехідники, шнури живлення, хаби/Кабель AWG"
+    },
+    {
+      "name": "Сервокабелі",
+      "url": "/cat426-servokabeli",
+      "parent": "/cat4-kabeli-provoda-perehodniki-shnyri-pitaniya-habi",
+      "subperent": null,
+      "fullname": "Кабелі, дроти, перехідники, шнури живлення, хаби/Сервокабелі"
+    },
+    {
+      "name": "220В",
+      "url": "/cat187-kabeli-220",
+      "parent": "/cat4-kabeli-provoda-perehodniki-shnyri-pitaniya-habi",
+      "subperent": null,
+      "fullname": "Кабелі, дроти, перехідники, шнури живлення, хаби/220В"
+    },
+    {
+      "name": "USB",
+      "url": "/cat188-usb",
+      "parent": "/cat4-kabeli-provoda-perehodniki-shnyri-pitaniya-habi",
+      "subperent": null,
+      "fullname": "Кабелі, дроти, перехідники, шнури живлення, хаби/USB"
+    },
+    {
+      "name": "USB-хаби",
+      "url": "/cat278-usb-habi",
+      "parent": "/cat4-kabeli-provoda-perehodniki-shnyri-pitaniya-habi",
+      "subperent": null,
+      "fullname": "Кабелі, дроти, перехідники, шнури живлення, хаби/USB-хаби"
+    },
+    {
+      "name": "HDMI",
+      "url": "/cat189-hdmi",
+      "parent": "/cat4-kabeli-provoda-perehodniki-shnyri-pitaniya-habi",
+      "subperent": null,
+      "fullname": "Кабелі, дроти, перехідники, шнури живлення, хаби/HDMI"
+    },
+    {
+      "name": "Ethernet",
+      "url": "/cat190-ethernet",
+      "parent": "/cat4-kabeli-provoda-perehodniki-shnyri-pitaniya-habi",
+      "subperent": null,
+      "fullname": "Кабелі, дроти, перехідники, шнури живлення, хаби/Ethernet"
+    },
+    {
+      "name": "Макетування",
+      "url": "/cat11-aketirovanie",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Макетування"
+    },
+    {
+      "name": "Безпаєчні макетні плати",
+      "url": "/cat39-maketni-plati",
+      "parent": "/cat11-aketirovanie",
+      "subperent": null,
+      "fullname": "Макетування/Безпаєчні макетні плати"
+    },
+    {
+      "name": "Макетні плати під пайку",
+      "url": "/cat164-maketnie-plati-pod-paiky",
+      "parent": "/cat11-aketirovanie",
+      "subperent": null,
+      "fullname": "Макетування/Макетні плати під пайку"
+    },
+    {
+      "name": "Стеклотекстоліт",
+      "url": "/cat248-steklotekstolit",
+      "parent": "/cat11-aketirovanie",
+      "subperent": null,
+      "fullname": "Макетування/Стеклотекстоліт"
+    },
+    {
+      "name": "Дроти, перемички",
+      "url": "/cat40-rovodaperemichki",
+      "parent": "/cat11-aketirovanie",
+      "subperent": null,
+      "fullname": "Макетування/Дроти, перемички"
+    },
+    {
+      "name": "Роз'єми, конектори, клемники",
+      "url": "/cat276-razemi-konnektori-klemmniki",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Роз'єми, конектори, клемники"
+    },
+    {
+      "name": "Роз'єми низковольтні DC",
+      "url": "/cat323-razemi-nizkovoltnie-dc",
+      "parent": "/cat276-razemi-konnektori-klemmniki",
+      "subperent": null,
+      "fullname": "Роз'єми, конектори, клемники/Роз'єми низковольтні DC"
+    },
+    {
+      "name": "Роз'єми USB",
+      "url": "/cat324-razemi-usb",
+      "parent": "/cat276-razemi-konnektori-klemmniki",
+      "subperent": null,
+      "fullname": "Роз'єми, конектори, клемники/Роз'єми USB"
+    },
+    {
+      "name": "Роз'єми",
+      "url": "/cat41-razemi",
+      "parent": "/cat276-razemi-konnektori-klemmniki",
+      "subperent": null,
+      "fullname": "Роз'єми, конектори, клемники/Роз'єми"
+    },
+    {
+      "name": "Роз'єми XH",
+      "url": "/cat288-razemi-xh",
+      "parent": "/cat276-razemi-konnektori-klemmniki",
+      "subperent": null,
+      "fullname": "Роз'єми, конектори, клемники/Роз'єми XH"
+    },
+    {
+      "name": "Конектори",
+      "url": "/cat91-konnektori",
+      "parent": "/cat276-razemi-konnektori-klemmniki",
+      "subperent": null,
+      "fullname": "Роз'єми, конектори, клемники/Конектори"
+    },
+    {
+      "name": "Конектори Dupont",
+      "url": "/cat289-konnektori-dupont",
+      "parent": "/cat276-razemi-konnektori-klemmniki",
+      "subperent": null,
+      "fullname": "Роз'єми, конектори, клемники/Конектори Dupont"
+    },
+    {
+      "name": "Роз'єми штирьові",
+      "url": "/cat290-razemi-shtirevie",
+      "parent": "/cat276-razemi-konnektori-klemmniki",
+      "subperent": null,
+      "fullname": "Роз'єми, конектори, клемники/Роз'єми штирьові"
+    },
+    {
+      "name": "Клемники",
+      "url": "/cat268-klemmniki",
+      "parent": "/cat276-razemi-konnektori-klemmniki",
+      "subperent": null,
+      "fullname": "Роз'єми, конектори, клемники/Клемники"
+    },
+    {
+      "name": "ВЧ-роз'єми та перехідники BNC",
+      "url": "/cat277-vch-razemi-i-perehodniki",
+      "parent": "/cat276-razemi-konnektori-klemmniki",
+      "subperent": null,
+      "fullname": "Роз'єми, конектори, клемники/ВЧ-роз'єми та перехідники BNC"
+    },
+    {
+      "name": "SMA роз'єми та перехідники",
+      "url": "/cat326-sma-razemi-i-perehodniki",
+      "parent": "/cat276-razemi-konnektori-klemmniki",
+      "subperent": null,
+      "fullname": "Роз'єми, конектори, клемники/SMA роз'єми та перехідники"
+    },
+    {
+      "name": "Радіокомпоненти",
+      "url": "/cat10-radiokomponenti",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Радіокомпоненти"
+    },
+    {
+      "name": "Реле",
+      "url": "/cat67-rele",
+      "parent": "/cat10-radiokomponenti",
+      "subperent": null,
+      "fullname": "Радіокомпоненти/Реле"
+    },
+    {
+      "name": "Електромеханічні",
+      "url": "/cat173-elektromehanicheskie",
+      "parent": "/cat10-radiokomponenti",
+      "subparent": "/cat67-rele",
+      "fullname": "Реле/Електромеханічні"
+    },
+    {
+      "name": "Твердотільні",
+      "url": "/cat174-tverdotelnie",
+      "parent": "/cat10-radiokomponenti",
+      "subparent": "/cat67-rele",
+      "fullname": "Реле/Твердотільні"
+    },
+    {
+      "name": "Пристрої на базі реле",
+      "url": "/cat175-ystroistva-na-baze-rele",
+      "parent": "/cat10-radiokomponenti",
+      "subparent": "/cat67-rele",
+      "fullname": "Реле/Пристрої на базі реле"
+    },
+    {
+      "name": "Мікроконтролери",
+      "url": "/cat366-mikrokontrolleri",
+      "parent": "/cat10-radiokomponenti",
+      "subperent": null,
+      "fullname": "Радіокомпоненти/Мікроконтролери"
+    },
+    {
+      "name": "Напівпровідники",
+      "url": "/cat181-polyprovodniki",
+      "parent": "/cat10-radiokomponenti",
+      "subperent": null,
+      "fullname": "Радіокомпоненти/Напівпровідники"
+    },
+    {
+      "name": "Випрямлячі",
+      "url": "/cat404-vipryamlyachi",
+      "parent": "/cat10-radiokomponenti",
+      "subparent": "/cat181-polyprovodniki",
+      "fullname": "Напівпровідники/Випрямлячі"
+    },
+    {
+      "name": "Стабілізатори напруги",
+      "url": "/cat406-stabilizatori-naprygi",
+      "parent": "/cat10-radiokomponenti",
+      "subparent": "/cat181-polyprovodniki",
+      "fullname": "Напівпровідники/Стабілізатори напруги"
+    },
+    {
+      "name": "Транзистори малопотужні",
+      "url": "/cat407-tranzistori-malopotyjni",
+      "parent": "/cat10-radiokomponenti",
+      "subparent": "/cat181-polyprovodniki",
+      "fullname": "Напівпровідники/Транзистори малопотужні"
+    },
+    {
+      "name": "Транзистори силові",
+      "url": "/cat408-tranzistori-silovi",
+      "parent": "/cat10-radiokomponenti",
+      "subparent": "/cat181-polyprovodniki",
+      "fullname": "Напівпровідники/Транзистори силові"
+    },
+    {
+      "name": "Мікросхеми",
+      "url": "/cat412-mikroshemi",
+      "parent": "/cat10-radiokomponenti",
+      "subparent": "/cat181-polyprovodniki",
+      "fullname": "Напівпровідники/Мікросхеми"
+    },
+    {
+      "name": "Резистори",
+      "url": "/cat183-rezistori",
+      "parent": "/cat10-radiokomponenti",
+      "subperent": null,
+      "fullname": "Радіокомпоненти/Резистори"
+    },
+    {
+      "name": "Резистори постійні",
+      "url": "/cat399-rezistori-postiini",
+      "parent": "/cat10-radiokomponenti",
+      "subparent": "/cat183-rezistori",
+      "fullname": "Резистори/Резистори постійні"
+    },
+    {
+      "name": "Резистори змінні",
+      "url": "/cat334-rezistori-peremennie",
+      "parent": "/cat10-radiokomponenti",
+      "subparent": "/cat183-rezistori",
+      "fullname": "Резистори/Резистори змінні"
+    },
+    {
+      "name": "Резистори підлаштування",
+      "url": "/cat346-rezistori-podstroechnie",
+      "parent": "/cat10-radiokomponenti",
+      "subparent": "/cat183-rezistori",
+      "fullname": "Резистори/Резистори підлаштування"
+    },
+    {
+      "name": "Запобіжники",
+      "url": "/cat384-zapobijniki",
+      "parent": "/cat10-radiokomponenti",
+      "subperent": null,
+      "fullname": "Радіокомпоненти/Запобіжники"
+    },
+    {
+      "name": "Конденсатори",
+      "url": "/cat411-kondensatori",
+      "parent": "/cat10-radiokomponenti",
+      "subperent": null,
+      "fullname": "Радіокомпоненти/Конденсатори"
+    },
+    {
+      "name": "Панельки під мікросхеми",
+      "url": "/cat410-panelki-pid-mikroshemi",
+      "parent": "/cat10-radiokomponenti",
+      "subperent": null,
+      "fullname": "Радіокомпоненти/Панельки під мікросхеми"
+    },
+    {
+      "name": "Вимикачі, перемикачі, кнопки",
+      "url": "/cat295-vimikachi-peremikachi-knopki",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Вимикачі, перемикачі, кнопки"
+    },
+    {
+      "name": "Сенсорні",
+      "url": "/cat413-sensorni",
+      "parent": "/cat295-vimikachi-peremikachi-knopki",
+      "subperent": null,
+      "fullname": "Вимикачі, перемикачі, кнопки/Сенсорні"
+    },
+    {
+      "name": "DIP",
+      "url": "/cat414-dip",
+      "parent": "/cat295-vimikachi-peremikachi-knopki",
+      "subperent": null,
+      "fullname": "Вимикачі, перемикачі, кнопки/DIP"
+    },
+    {
+      "name": "Перемикачі прямокутні",
+      "url": "/cat198-peremikachi-pryamokytni",
+      "parent": "/cat295-vimikachi-peremikachi-knopki",
+      "subperent": null,
+      "fullname": "Вимикачі, перемикачі, кнопки/Перемикачі прямокутні"
+    },
+    {
+      "name": "Перемикачі круглі",
+      "url": "/cat438-peremikachi-krygli",
+      "parent": "/cat295-vimikachi-peremikachi-knopki",
+      "subperent": null,
+      "fullname": "Вимикачі, перемикачі, кнопки/Перемикачі круглі"
+    },
+    {
+      "name": "Перемикачі повзункові",
+      "url": "/cat437-peremikachi-povzynkovi",
+      "parent": "/cat295-vimikachi-peremikachi-knopki",
+      "subperent": null,
+      "fullname": "Вимикачі, перемикачі, кнопки/Перемикачі повзункові"
+    },
+    {
+      "name": "Дистанційні вимикачі",
+      "url": "/cat335-distancionnie-vikluchateli",
+      "parent": "/cat295-vimikachi-peremikachi-knopki",
+      "subperent": null,
+      "fullname": "Вимикачі, перемикачі, кнопки/Дистанційні вимикачі"
+    },
+    {
+      "name": "Кнопки",
+      "url": "/cat294-knopki",
+      "parent": "/cat295-vimikachi-peremikachi-knopki",
+      "subperent": null,
+      "fullname": "Вимикачі, перемикачі, кнопки/Кнопки"
+    },
+    {
+      "name": "Концевики",
+      "url": "/cat296-konceviki",
+      "parent": "/cat295-vimikachi-peremikachi-knopki",
+      "subperent": null,
+      "fullname": "Вимикачі, перемикачі, кнопки/Концевики"
+    },
+    {
+      "name": "Тумблери серії MTS",
+      "url": "/cat435-tymbleri-serii-mts",
+      "parent": "/cat295-vimikachi-peremikachi-knopki",
+      "subperent": null,
+      "fullname": "Вимикачі, перемикачі, кнопки/Тумблери серії MTS"
+    },
+    {
+      "name": "Тумблери серії RLS",
+      "url": "/cat440-tymbleri-serii-rls",
+      "parent": "/cat295-vimikachi-peremikachi-knopki",
+      "subperent": null,
+      "fullname": "Вимикачі, перемикачі, кнопки/Тумблери серії RLS"
+    },
+    {
+      "name": "Тумблери серії 1ххх",
+      "url": "/cat436-tymbleri-serii-1hhh",
+      "parent": "/cat295-vimikachi-peremikachi-knopki",
+      "subperent": null,
+      "fullname": "Вимикачі, перемикачі, кнопки/Тумблери серії 1ххх"
+    },
+    {
+      "name": "Пристрої введення, клавіатури, джойстики",
+      "url": "/cat179-ystroistva-vvoda-klaviatyri-djoistiki",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Пристрої введення, клавіатури, джойстики"
+    },
+    {
+      "name": "Конвертори, перетворювачі",
+      "url": "/cat68-perehodniki-konvertori",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Конвертори, перетворювачі"
+    },
+    {
+      "name": "USB - UART - TTL",
+      "url": "/cat167-usb-uart-ttl",
+      "parent": "/cat68-perehodniki-konvertori",
+      "subperent": null,
+      "fullname": "Конвертори, перетворювачі/USB - UART - TTL"
+    },
+    {
+      "name": "RS232, RS485, DB9",
+      "url": "/cat168-rs232-rs485-db9",
+      "parent": "/cat68-perehodniki-konvertori",
+      "subperent": null,
+      "fullname": "Конвертори, перетворювачі/RS232, RS485, DB9"
+    },
+    {
+      "name": "Відео, VGA, HDMI, DVI",
+      "url": "/cat169-video-vga-hdmi-dvi",
+      "parent": "/cat68-perehodniki-konvertori",
+      "subperent": null,
+      "fullname": "Конвертори, перетворювачі/Відео, VGA, HDMI, DVI"
+    },
+    {
+      "name": "Перетворювачі рівнів",
+      "url": "/cat94-peretvoruvachi-rivniv",
+      "parent": "/cat68-perehodniki-konvertori",
+      "subperent": null,
+      "fullname": "Конвертори, перетворювачі/Перетворювачі рівнів"
+    },
+    {
+      "name": "Інше",
+      "url": "/cat170-prochie",
+      "parent": "/cat68-perehodniki-konvertori",
+      "subperent": null,
+      "fullname": "Конвертори, перетворювачі/Інше"
+    },
+    {
+      "name": "LED",
+      "url": "/cat259-led",
+      "parent": null,
+      "subparent": null,
+      "fullname": "LED"
+    },
+    {
+      "name": "Ліхтарики",
+      "url": "/cat375-fonariki",
+      "parent": "/cat259-led",
+      "subperent": null,
+      "fullname": "LED/Ліхтарики"
+    },
+    {
+      "name": "Світлодіодні лампи",
+      "url": "/cat376-svetodiodnie-lampi",
+      "parent": "/cat259-led",
+      "subperent": null,
+      "fullname": "LED/Світлодіодні лампи"
+    },
+    {
+      "name": "Світлодіоди",
+      "url": "/cat30-vetodiodi",
+      "parent": "/cat259-led",
+      "subperent": null,
+      "fullname": "LED/Світлодіоди"
+    },
+    {
+      "name": "Світлодіодні модулі",
+      "url": "/cat137-svetodiodnie-modyli",
+      "parent": "/cat259-led",
+      "subperent": null,
+      "fullname": "LED/Світлодіодні модулі"
+    },
+    {
+      "name": "Світлодіодні індикатори",
+      "url": "/cat236-svetodiodnie-indikatori",
+      "parent": "/cat259-led",
+      "subperent": null,
+      "fullname": "LED/Світлодіодні індикатори"
+    },
+    {
+      "name": "Світлодіодні стрічки",
+      "url": "/cat264-svetodiodnie-lenti",
+      "parent": "/cat259-led",
+      "subperent": null,
+      "fullname": "LED/Світлодіодні стрічки"
+    },
+    {
+      "name": "Світлодіодні стрічки (периферія)",
+      "url": "/cat279-svetodiodnie-lenti-soediniteli-konnektori-razemi",
+      "parent": "/cat259-led",
+      "subperent": null,
+      "fullname": "LED/Світлодіодні стрічки (периферія)"
+    },
+    {
+      "name": "Контролери і драйвери світлодіодів",
+      "url": "/cat101-draiveri-svetodiodov",
+      "parent": "/cat259-led",
+      "subperent": null,
+      "fullname": "LED/Контролери і драйвери світлодіодів"
+    },
+    {
+      "name": "Лазери",
+      "url": "/cat116-lazeri",
+      "parent": "/cat259-led",
+      "subperent": null,
+      "fullname": "LED/Лазери"
+    },
+    {
+      "name": "Електроживлення",
+      "url": "/cat378-elektrojivlennya",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Електроживлення"
+    },
+    {
+      "name": "Перетворювачі, стабілізатори, димери",
+      "url": "/cat362-preobrazovateli-napryajeniya-stabilizatori",
+      "parent": "/cat378-elektrojivlennya",
+      "subperent": null,
+      "fullname": "Електроживлення/Перетворювачі, стабілізатори, димери"
+    },
+    {
+      "name": "Модулі QC/PD",
+      "url": "/cat70-modyli-qcpd",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat362-preobrazovateli-napryajeniya-stabilizatori",
+      "fullname": "Перетворювачі, стабілізатори, димери/Модулі QC/PD"
+    },
+    {
+      "name": "Перетворювачі підвищуючі",
+      "url": "/cat26-reobrazovateli",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat362-preobrazovateli-napryajeniya-stabilizatori",
+      "fullname": "Перетворювачі, стабілізатори, димери/Перетворювачі підвищуючі"
+    },
+    {
+      "name": "Перетворювачі підвищуючі Pololu",
+      "url": "/cat421-peretvoruvachi-pidvishhyuchi-pololu",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat362-preobrazovateli-napryajeniya-stabilizatori",
+      "fullname": "Перетворювачі, стабілізатори, димери/Перетворювачі підвищуючі Pololu"
+    },
+    {
+      "name": "Перетворювачі понижуючі",
+      "url": "/cat178-preobrazovateli-ponijaushhie",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat362-preobrazovateli-napryajeniya-stabilizatori",
+      "fullname": "Перетворювачі, стабілізатори, димери/Перетворювачі понижуючі"
+    },
+    {
+      "name": "Перетворювачі понижуючі Pololu",
+      "url": "/cat420-peretvoruvachi-ponijyuchi-pololu",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat362-preobrazovateli-napryajeniya-stabilizatori",
+      "fullname": "Перетворювачі, стабілізатори, димери/Перетворювачі понижуючі Pololu"
+    },
+    {
+      "name": "Перетворювачі двонаправлені",
+      "url": "/cat368-preobrazovateli-dvynapravlennie",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat362-preobrazovateli-napryajeniya-stabilizatori",
+      "fullname": "Перетворювачі, стабілізатори, димери/Перетворювачі двонаправлені"
+    },
+    {
+      "name": "Силові ключі, регулятори потужності",
+      "url": "/cat284-dimmeri-silovie-kluchi-regylyatori-moshhnosti",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat362-preobrazovateli-napryajeniya-stabilizatori",
+      "fullname": "Перетворювачі, стабілізатори, димери/Силові ключі, регулятори потужності"
+    },
+    {
+      "name": "Мережеві джерела живлення",
+      "url": "/cat379-merejevi-djerela-jivlennya",
+      "parent": "/cat378-elektrojivlennya",
+      "subperent": null,
+      "fullname": "Електроживлення/Мережеві джерела живлення"
+    },
+    {
+      "name": "Блоки живлення",
+      "url": "/cat27-bloki-pitaniya",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat379-merejevi-djerela-jivlennya",
+      "fullname": "Мережеві джерела живлення/Блоки живлення"
+    },
+    {
+      "name": "Блоки живлення негерметичні",
+      "url": "/cat200-bloki-pitaniya-negermetichnie",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat379-merejevi-djerela-jivlennya",
+      "fullname": "Мережеві джерела живлення/Блоки живлення негерметичні"
+    },
+    {
+      "name": "Модулі живлення",
+      "url": "/cat201-modyli-pitaniya",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat379-merejevi-djerela-jivlennya",
+      "fullname": "Мережеві джерела живлення/Модулі живлення"
+    },
+    {
+      "name": "Лабораторні блоки живлення",
+      "url": "/cat272-laboratornie-bloki-pitaniya",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat379-merejevi-djerela-jivlennya",
+      "fullname": "Мережеві джерела живлення/Лабораторні блоки живлення"
+    },
+    {
+      "name": "Драйвери світлодіодів",
+      "url": "/cat451-draiveri-svitlodiodiv",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat379-merejevi-djerela-jivlennya",
+      "fullname": "Мережеві джерела живлення/Драйвери світлодіодів"
+    },
+    {
+      "name": "Кабелі живлення, перехідники",
+      "url": "/cat258-kabeli-pitaniya-perehodniki",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat379-merejevi-djerela-jivlennya",
+      "fullname": "Мережеві джерела живлення/Кабелі живлення, перехідники"
+    },
+    {
+      "name": "Мережеві фільтри-подовжувачі",
+      "url": "/cat260-setevie-filtri-ydliniteli",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat379-merejevi-djerela-jivlennya",
+      "fullname": "Мережеві джерела живлення/Мережеві фільтри-подовжувачі"
+    },
+    {
+      "name": "Автономні джерела живлення",
+      "url": "/cat380-avtonomni-djerela-jivlennya",
+      "parent": "/cat378-elektrojivlennya",
+      "subperent": null,
+      "fullname": "Електроживлення/Автономні джерела живлення"
+    },
+    {
+      "name": "Модулі BMS",
+      "url": "/cat381-modyli-bms",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat380-avtonomni-djerela-jivlennya",
+      "fullname": "Автономні джерела живлення/Модулі BMS"
+    },
+    {
+      "name": "Акумулятори Li-Po",
+      "url": "/cat25-akkymylyatori-li-po",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat380-avtonomni-djerela-jivlennya",
+      "fullname": "Автономні джерела живлення/Акумулятори Li-Po"
+    },
+    {
+      "name": "Акумулятори Li-Po (форматні)",
+      "url": "/cat332-akkymylyatori-li-po-formatnie",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat380-avtonomni-djerela-jivlennya",
+      "fullname": "Автономні джерела живлення/Акумулятори Li-Po (форматні)"
+    },
+    {
+      "name": "Акумулятори NiMH",
+      "url": "/cat220-akkymylyatori-nimh",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat380-avtonomni-djerela-jivlennya",
+      "fullname": "Автономні джерела живлення/Акумулятори NiMH"
+    },
+    {
+      "name": "Акумулятори Li-Ion 14500|18650|21700|32700",
+      "url": "/cat221-akkymylyatori-li-ion-18650",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat380-avtonomni-djerela-jivlennya",
+      "fullname": "Автономні джерела живлення/Акумулятори Li-Ion 14500|18650|21700|32700"
+    },
+    {
+      "name": "Батарейки",
+      "url": "/cat194-batareiki",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat380-avtonomni-djerela-jivlennya",
+      "fullname": "Автономні джерела живлення/Батарейки"
+    },
+    {
+      "name": "Тестери батарей та акумуляторів",
+      "url": "/cat367-testeri-batareek-i-akkymylyatorov",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat380-avtonomni-djerela-jivlennya",
+      "fullname": "Автономні джерела живлення/Тестери батарей та акумуляторів"
+    },
+    {
+      "name": "Портативні батареї Powerbank",
+      "url": "/cat369-portativnie-batarei-powerbank",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat380-avtonomni-djerela-jivlennya",
+      "fullname": "Автономні джерела живлення/Портативні батареї Powerbank"
+    },
+    {
+      "name": "Зарядні пристрої",
+      "url": "/cat297-zaryadni-pristroi",
+      "parent": "/cat378-elektrojivlennya",
+      "subperent": null,
+      "fullname": "Електроживлення/Зарядні пристрої"
+    },
+    {
+      "name": "Зарядні пристрої",
+      "url": "/cat32-aryadnieystroistva",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat297-zaryadni-pristroi",
+      "fullname": "Зарядні пристрої/Зарядні пристрої"
+    },
+    {
+      "name": "Зарядні модулі",
+      "url": "/cat211-zaryadni-modyli",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat297-zaryadni-pristroi",
+      "fullname": "Зарядні пристрої/Зарядні модулі"
+    },
+    {
+      "name": "Батарейні відсіки",
+      "url": "/cat225-batareini-vidsiki",
+      "parent": "/cat378-elektrojivlennya",
+      "subperent": null,
+      "fullname": "Електроживлення/Батарейні відсіки"
+    },
+    {
+      "name": "Батарейні відсіки 18650",
+      "url": "/cat117-batareinie-otseki-18650",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat225-batareini-vidsiki",
+      "fullname": "Батарейні відсіки/Батарейні відсіки 18650"
+    },
+    {
+      "name": "Батарейні відсіки AA",
+      "url": "/cat357-batareinie-otseki-aa",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat225-batareini-vidsiki",
+      "fullname": "Батарейні відсіки/Батарейні відсіки AA"
+    },
+    {
+      "name": "Батарейні відсіки AAA",
+      "url": "/cat358-batareinie-otseki-aaa",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat225-batareini-vidsiki",
+      "fullname": "Батарейні відсіки/Батарейні відсіки AAA"
+    },
+    {
+      "name": "Батарейні відсіки інші",
+      "url": "/cat359-batareinie-otseki-prochie",
+      "parent": "/cat378-elektrojivlennya",
+      "subparent": "/cat225-batareini-vidsiki",
+      "fullname": "Батарейні відсіки/Батарейні відсіки інші"
+    },
+    {
+      "name": "Сонячна енергія",
+      "url": "/cat28-sonyachna-energiya",
+      "parent": "/cat378-elektrojivlennya",
+      "subperent": null,
+      "fullname": "Електроживлення/Сонячна енергія"
+    },
+    {
+      "name": "Інше",
+      "url": "/cat33-inshe",
+      "parent": "/cat378-elektrojivlennya",
+      "subperent": null,
+      "fullname": "Електроживлення/Інше"
+    },
+    {
+      "name": "Деталі для літаючих апаратів",
+      "url": "/cat35-etaushhieapparati",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Деталі для літаючих апаратів"
+    },
+    {
+      "name": "Радіо апаратура, приймачі",
+      "url": "/cat48-pparatyra-ypravleniya",
+      "parent": "/cat35-etaushhieapparati",
+      "subperent": null,
+      "fullname": "Деталі для літаючих апаратів/Радіо апаратура, приймачі"
+    },
+    {
+      "name": "KIT, рами, шасі, корпуси",
+      "url": "/cat50-rami-shasi-korpysi",
+      "parent": "/cat35-etaushhieapparati",
+      "subperent": null,
+      "fullname": "Деталі для літаючих апаратів/KIT, рами, шасі, корпуси"
+    },
+    {
+      "name": "Польотні контролери",
+      "url": "/cat60-poletnie-kontrolleri",
+      "parent": "/cat35-etaushhieapparati",
+      "subperent": null,
+      "fullname": "Деталі для літаючих апаратів/Польотні контролери"
+    },
+    {
+      "name": "Телеметрія",
+      "url": "/cat58-telemetriya",
+      "parent": "/cat35-etaushhieapparati",
+      "subperent": null,
+      "fullname": "Деталі для літаючих апаратів/Телеметрія"
+    },
+    {
+      "name": "Регулятори ходу ESC",
+      "url": "/cat49-regylyatori-hody-esc",
+      "parent": "/cat35-etaushhieapparati",
+      "subperent": null,
+      "fullname": "Деталі для літаючих апаратів/Регулятори ходу ESC"
+    },
+    {
+      "name": "Гвинти й пропелери",
+      "url": "/cat51-gvinti-i-propeleri",
+      "parent": "/cat35-etaushhieapparati",
+      "subperent": null,
+      "fullname": "Деталі для літаючих апаратів/Гвинти й пропелери"
+    },
+    {
+      "name": "Мотори",
+      "url": "/cat52-motori",
+      "parent": "/cat35-etaushhieapparati",
+      "subperent": null,
+      "fullname": "Деталі для літаючих апаратів/Мотори"
+    },
+    {
+      "name": "GPS і компас",
+      "url": "/cat59-gps-i-kompas",
+      "parent": "/cat35-etaushhieapparati",
+      "subperent": null,
+      "fullname": "Деталі для літаючих апаратів/GPS і компас"
+    },
+    {
+      "name": "FPV",
+      "url": "/cat100-fpv",
+      "parent": "/cat35-etaushhieapparati",
+      "subperent": null,
+      "fullname": "Деталі для літаючих апаратів/FPV"
+    },
+    {
+      "name": "Роз'єми, коннектори",
+      "url": "/cat62-razemi-konnektori",
+      "parent": "/cat35-etaushhieapparati",
+      "subperent": null,
+      "fullname": "Деталі для літаючих апаратів/Роз'єми, коннектори"
+    },
+    {
+      "name": "Проводи, кабелі, перехідники",
+      "url": "/cat285-provoda-kabeli-perehodniki",
+      "parent": "/cat35-etaushhieapparati",
+      "subperent": null,
+      "fullname": "Деталі для літаючих апаратів/Проводи, кабелі, перехідники"
+    },
+    {
+      "name": "Датчики струму, BECи",
+      "url": "/cat64-datchiki-strymy-beci",
+      "parent": "/cat35-etaushhieapparati",
+      "subperent": null,
+      "fullname": "Деталі для літаючих апаратів/Датчики струму, BECи"
+    },
+    {
+      "name": "Інше",
+      "url": "/cat61-others",
+      "parent": "/cat35-etaushhieapparati",
+      "subperent": null,
+      "fullname": "Деталі для літаючих апаратів/Інше"
+    },
+    {
+      "name": "Магніти неодимові",
+      "url": "/cat157-neodimovie-magniti",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Магніти неодимові"
+    },
+    {
+      "name": "Прямокутні",
+      "url": "/cat159-pryamoygolnie",
+      "parent": "/cat157-neodimovie-magniti",
+      "subperent": null,
+      "fullname": "Магніти неодимові/Прямокутні"
+    },
+    {
+      "name": "Круглі",
+      "url": "/cat160-disk",
+      "parent": "/cat157-neodimovie-magniti",
+      "subperent": null,
+      "fullname": "Магніти неодимові/Круглі"
+    },
+    {
+      "name": "Кріпильні",
+      "url": "/cat161-krepejnie",
+      "parent": "/cat157-neodimovie-magniti",
+      "subperent": null,
+      "fullname": "Магніти неодимові/Кріпильні"
+    },
+    {
+      "name": "Кільця",
+      "url": "/cat237-magniti-neodimovie-kolca",
+      "parent": "/cat157-neodimovie-magniti",
+      "subperent": null,
+      "fullname": "Магніти неодимові/Кільця"
+    },
+    {
+      "name": "Інструменти, обладнання",
+      "url": "/cat382-instrymenti-obladnannya",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Інструменти, обладнання"
+    },
+    {
+      "name": "Паяльне обладнання",
+      "url": "/cat152-payalnoe-oborydovanie",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subperent": null,
+      "fullname": "Інструменти, обладнання/Паяльне обладнання"
+    },
+    {
+      "name": "Паяльники і набори",
+      "url": "/cat251-payalniki-i-nabori",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat152-payalnoe-oborydovanie",
+      "fullname": "Паяльне обладнання/Паяльники і набори"
+    },
+    {
+      "name": "Паяльні станції",
+      "url": "/cat252-payalnie-stancii",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat152-payalnoe-oborydovanie",
+      "fullname": "Паяльне обладнання/Паяльні станції"
+    },
+    {
+      "name": "Фени, газові горілки и паяльники",
+      "url": "/cat253-feni-gazovie-gorelki-i-payalniki",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat152-payalnoe-oborydovanie",
+      "fullname": "Паяльне обладнання/Фени, газові горілки и паяльники"
+    },
+    {
+      "name": "Паяльні аксесуари",
+      "url": "/cat254-payalnie-aksessyari",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat152-payalnoe-oborydovanie",
+      "fullname": "Паяльне обладнання/Паяльні аксесуари"
+    },
+    {
+      "name": "Флюси, паяльні пасти",
+      "url": "/cat257-flusi-payalnie-pasti",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat152-payalnoe-oborydovanie",
+      "fullname": "Паяльне обладнання/Флюси, паяльні пасти"
+    },
+    {
+      "name": "Припій",
+      "url": "/cat256-pripoi",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat152-payalnoe-oborydovanie",
+      "fullname": "Паяльне обладнання/Припій"
+    },
+    {
+      "name": "Жала для паяльників",
+      "url": "/cat255-jala-dlya-payalnikov",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat152-payalnoe-oborydovanie",
+      "fullname": "Паяльне обладнання/Жала для паяльників"
+    },
+    {
+      "name": "Інші паяльні витратні матеріали",
+      "url": "/cat209-payalnie-rashodniki",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat152-payalnoe-oborydovanie",
+      "fullname": "Паяльне обладнання/Інші паяльні витратні матеріали"
+    },
+    {
+      "name": "Вимірювальні прилади",
+      "url": "/cat92-izmeritelnie-pribori",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subperent": null,
+      "fullname": "Інструменти, обладнання/Вимірювальні прилади"
+    },
+    {
+      "name": "Мультиметры Pro'sKit",
+      "url": "/cat441-myltimetri-proskit",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat92-izmeritelnie-pribori",
+      "fullname": "Вимірювальні прилади/Мультиметры Pro'sKit"
+    },
+    {
+      "name": "Мультиметри BSIDE",
+      "url": "/cat442-myltimetri-bside",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat92-izmeritelnie-pribori",
+      "fullname": "Вимірювальні прилади/Мультиметри BSIDE"
+    },
+    {
+      "name": "Мультиметри Richmeters",
+      "url": "/cat443-myltimetri-richmeters",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat92-izmeritelnie-pribori",
+      "fullname": "Вимірювальні прилади/Мультиметри Richmeters"
+    },
+    {
+      "name": "Мультиметри ANENG",
+      "url": "/cat444-myltimetri-aneng",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat92-izmeritelnie-pribori",
+      "fullname": "Вимірювальні прилади/Мультиметри ANENG"
+    },
+    {
+      "name": "Мультиметри UNI-T",
+      "url": "/cat141-myltimetri-uni-t",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat92-izmeritelnie-pribori",
+      "fullname": "Вимірювальні прилади/Мультиметри UNI-T"
+    },
+    {
+      "name": "Мультиметри решта",
+      "url": "/cat445-myltimetri-reshta",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat92-izmeritelnie-pribori",
+      "fullname": "Вимірювальні прилади/Мультиметри решта"
+    },
+    {
+      "name": "Осцилографи",
+      "url": "/cat142-oscillografi",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat92-izmeritelnie-pribori",
+      "fullname": "Вимірювальні прилади/Осцилографи"
+    },
+    {
+      "name": "Щупи, затискачі",
+      "url": "/cat333-shypi-zajimi",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat92-izmeritelnie-pribori",
+      "fullname": "Вимірювальні прилади/Щупи, затискачі"
+    },
+    {
+      "name": "Вимірювальні модулі",
+      "url": "/cat140-izmeritelnie-modyli",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat92-izmeritelnie-pribori",
+      "fullname": "Вимірювальні прилади/Вимірювальні модулі"
+    },
+    {
+      "name": "Тестери елементів, кабелів",
+      "url": "/cat144-testeri-elementov-kabelei",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat92-izmeritelnie-pribori",
+      "fullname": "Вимірювальні прилади/Тестери елементів, кабелів"
+    },
+    {
+      "name": "Температура",
+      "url": "/cat143-prochie",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat92-izmeritelnie-pribori",
+      "fullname": "Вимірювальні прилади/Температура"
+    },
+    {
+      "name": "Генератори сигналів",
+      "url": "/cat330-generatori-signalov",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat92-izmeritelnie-pribori",
+      "fullname": "Вимірювальні прилади/Генератори сигналів"
+    },
+    {
+      "name": "Інші",
+      "url": "/cat385-inshi",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat92-izmeritelnie-pribori",
+      "fullname": "Вимірювальні прилади/Інші"
+    },
+    {
+      "name": "Ручний інструмент",
+      "url": "/cat18-rychnii-instryment",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subperent": null,
+      "fullname": "Інструменти, обладнання/Ручний інструмент"
+    },
+    {
+      "name": "Кусачки, бокорізи, пасатижі",
+      "url": "/cat300-kysachki-bokorezi-passatiji",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat18-rychnii-instryment",
+      "fullname": "Ручний інструмент/Кусачки, бокорізи, пасатижі"
+    },
+    {
+      "name": "Ножі, скальпелі, ножиці",
+      "url": "/cat301-noji-skalpeli-nojnici",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat18-rychnii-instryment",
+      "fullname": "Ручний інструмент/Ножі, скальпелі, ножиці"
+    },
+    {
+      "name": "Викрутки, ключі",
+      "url": "/cat302-otvertki-kluchi",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat18-rychnii-instryment",
+      "fullname": "Ручний інструмент/Викрутки, ключі"
+    },
+    {
+      "name": "Пінцети, набори для ремонту",
+      "url": "/cat303-pinceti-nabori-dlya-remonta",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat18-rychnii-instryment",
+      "fullname": "Ручний інструмент/Пінцети, набори для ремонту"
+    },
+    {
+      "name": "Шуруповерти, дрилі, свердла",
+      "url": "/cat304-shyrypoverti-dreli-sverla",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat18-rychnii-instryment",
+      "fullname": "Ручний інструмент/Шуруповерти, дрилі, свердла"
+    },
+    {
+      "name": "Мультитул",
+      "url": "/cat308-myltityl",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat18-rychnii-instryment",
+      "fullname": "Ручний інструмент/Мультитул"
+    },
+    {
+      "name": "Клеєві пістолети",
+      "url": "/cat309-kleevie-pistoleti",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat18-rychnii-instryment",
+      "fullname": "Ручний інструмент/Клеєві пістолети"
+    },
+    {
+      "name": "Лінійки, рулетки",
+      "url": "/cat311-lineiki-ryletki",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat18-rychnii-instryment",
+      "fullname": "Ручний інструмент/Лінійки, рулетки"
+    },
+    {
+      "name": "Кліщі (обтиск, опресовування), знімачі ізоляції",
+      "url": "/cat312-kleshhi-objim-opressovka-semniki-izolyacii",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subparent": "/cat18-rychnii-instryment",
+      "fullname": "Ручний інструмент/Кліщі (обтиск, опресовування), знімачі ізоляції"
+    },
+    {
+      "name": "Набори компонентів",
+      "url": "/cat153-nabori-komponentov",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subperent": null,
+      "fullname": "Інструменти, обладнання/Набори компонентів"
+    },
+    {
+      "name": "Касетниці, органайзери, сортовики",
+      "url": "/cat154-kassetnici-organaizeri-sortoviki",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subperent": null,
+      "fullname": "Інструменти, обладнання/Касетниці, органайзери, сортовики"
+    },
+    {
+      "name": "Клеї",
+      "url": "/cat286-kleya",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subperent": null,
+      "fullname": "Інструменти, обладнання/Клеї"
+    },
+    {
+      "name": "Ізолента, скотч, термоусадка",
+      "url": "/cat310-izolenta-skotch-termoysadka",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subperent": null,
+      "fullname": "Інструменти, обладнання/Ізолента, скотч, термоусадка"
+    },
+    {
+      "name": "Інші інструменти",
+      "url": "/cat156-prochie-instrymenti",
+      "parent": "/cat382-instrymenti-obladnannya",
+      "subperent": null,
+      "fullname": "Інструменти, обладнання/Інші інструменти"
+    },
+    {
+      "name": "Корпуси універсальні, ніжки",
+      "url": "/cat184-korpysa-yniversalnie-nojki",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Корпуси універсальні, ніжки"
+    },
+    {
+      "name": "Корпуси",
+      "url": "/cat363-korpysa",
+      "parent": "/cat184-korpysa-yniversalnie-nojki",
+      "subperent": null,
+      "fullname": "Корпуси універсальні, ніжки/Корпуси"
+    },
+    {
+      "name": "Ніжки для корпусів",
+      "url": "/cat364-nojki-dlya-korpysov",
+      "parent": "/cat184-korpysa-yniversalnie-nojki",
+      "subperent": null,
+      "fullname": "Корпуси універсальні, ніжки/Ніжки для корпусів"
+    },
+    {
+      "name": "Охолодження",
+      "url": "/cat186-ohlajdenie",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Охолодження"
+    },
+    {
+      "name": "Вентилятори",
+      "url": "/cat374-ventilyatori",
+      "parent": "/cat186-ohlajdenie",
+      "subperent": null,
+      "fullname": "Охолодження/Вентилятори"
+    },
+    {
+      "name": "Вентилятори 30x30",
+      "url": "/cat307-ventilyatori-30x30",
+      "parent": "/cat186-ohlajdenie",
+      "subparent": "/cat374-ventilyatori",
+      "fullname": "Вентилятори/Вентилятори 30x30"
+    },
+    {
+      "name": "Вентилятори 40x40",
+      "url": "/cat350-ventilyatori-40x40",
+      "parent": "/cat186-ohlajdenie",
+      "subparent": "/cat374-ventilyatori",
+      "fullname": "Вентилятори/Вентилятори 40x40"
+    },
+    {
+      "name": "Вентилятори 50x50",
+      "url": "/cat351-ventilyatori-50x50",
+      "parent": "/cat186-ohlajdenie",
+      "subparent": "/cat374-ventilyatori",
+      "fullname": "Вентилятори/Вентилятори 50x50"
+    },
+    {
+      "name": "Вентилятори 60x60",
+      "url": "/cat352-ventilyatori-60x60",
+      "parent": "/cat186-ohlajdenie",
+      "subparent": "/cat374-ventilyatori",
+      "fullname": "Вентилятори/Вентилятори 60x60"
+    },
+    {
+      "name": "Вентилятори 70x70",
+      "url": "/cat353-ventilyatori-70x70",
+      "parent": "/cat186-ohlajdenie",
+      "subparent": "/cat374-ventilyatori",
+      "fullname": "Вентилятори/Вентилятори 70x70"
+    },
+    {
+      "name": "Вентилятори 80x80",
+      "url": "/cat354-ventilyatori-80x80",
+      "parent": "/cat186-ohlajdenie",
+      "subparent": "/cat374-ventilyatori",
+      "fullname": "Вентилятори/Вентилятори 80x80"
+    },
+    {
+      "name": "Вентилятори 90x90",
+      "url": "/cat355-ventilyatori-90x90",
+      "parent": "/cat186-ohlajdenie",
+      "subparent": "/cat374-ventilyatori",
+      "fullname": "Вентилятори/Вентилятори 90x90"
+    },
+    {
+      "name": "Вентилятори 120x120",
+      "url": "/cat356-ventilyatori-120x120",
+      "parent": "/cat186-ohlajdenie",
+      "subparent": "/cat374-ventilyatori",
+      "fullname": "Вентилятори/Вентилятори 120x120"
+    },
+    {
+      "name": "Радіатори",
+      "url": "/cat305-radiatori",
+      "parent": "/cat186-ohlajdenie",
+      "subperent": null,
+      "fullname": "Охолодження/Радіатори"
+    },
+    {
+      "name": "Термопасти, теплопровідні клеї",
+      "url": "/cat306-termopasti-teploprovodyashhie-kleya",
+      "parent": "/cat186-ohlajdenie",
+      "subperent": null,
+      "fullname": "Охолодження/Термопасти, теплопровідні клеї"
+    },
+    {
+      "name": "Готові пристрої",
+      "url": "/cat65-gotovie-ystroistva",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Готові пристрої"
+    },
+    {
+      "name": "3D",
+      "url": "/cat373-3d",
+      "parent": null,
+      "subparent": null,
+      "fullname": "3D"
+    },
+    {
+      "name": "3D принтери і ЧПУ",
+      "url": "/cat63-3d-printeri",
+      "parent": "/cat373-3d",
+      "subperent": null,
+      "fullname": "3D/3D принтери і ЧПУ"
+    },
+    {
+      "name": "Підшипники полімерні",
+      "url": "/cat128-podshipniki-polimernie",
+      "parent": "/cat373-3d",
+      "subparent": "/cat63-3d-printeri",
+      "fullname": "3D принтери і ЧПУ/Підшипники полімерні"
+    },
+    {
+      "name": "Підшипники лінійні",
+      "url": "/cat313-podshipniki-lineinie",
+      "parent": "/cat373-3d",
+      "subparent": "/cat63-3d-printeri",
+      "fullname": "3D принтери і ЧПУ/Підшипники лінійні"
+    },
+    {
+      "name": "Підшипники радіальні",
+      "url": "/cat314-podshipniki-radialnie",
+      "parent": "/cat373-3d",
+      "subparent": "/cat63-3d-printeri",
+      "fullname": "3D принтери і ЧПУ/Підшипники радіальні"
+    },
+    {
+      "name": "Вали, муфти, гайки",
+      "url": "/cat315-vali-myfti-gaiki",
+      "parent": "/cat373-3d",
+      "subparent": "/cat63-3d-printeri",
+      "fullname": "3D принтери і ЧПУ/Вали, муфти, гайки"
+    },
+    {
+      "name": "Концеві опори",
+      "url": "/cat316-koncevie-opori",
+      "parent": "/cat373-3d",
+      "subparent": "/cat63-3d-printeri",
+      "fullname": "3D принтери і ЧПУ/Концеві опори"
+    },
+    {
+      "name": "Підшипники фланцеві",
+      "url": "/cat317-podshipniki-flancevie",
+      "parent": "/cat373-3d",
+      "subparent": "/cat63-3d-printeri",
+      "fullname": "3D принтери і ЧПУ/Підшипники фланцеві"
+    },
+    {
+      "name": "Шківи, ремені",
+      "url": "/cat318-shkivi-remni",
+      "parent": "/cat373-3d",
+      "subparent": "/cat63-3d-printeri",
+      "fullname": "3D принтери і ЧПУ/Шківи, ремені"
+    },
+    {
+      "name": "Електроніка",
+      "url": "/cat127-elektronika",
+      "parent": "/cat373-3d",
+      "subparent": "/cat63-3d-printeri",
+      "fullname": "3D принтери і ЧПУ/Електроніка"
+    },
+    {
+      "name": "Двигуни",
+      "url": "/cat192-dvigateli",
+      "parent": "/cat373-3d",
+      "subparent": "/cat63-3d-printeri",
+      "fullname": "3D принтери і ЧПУ/Двигуни"
+    },
+    {
+      "name": "Драйвери",
+      "url": "/cat171-draiveri",
+      "parent": "/cat373-3d",
+      "subparent": "/cat63-3d-printeri",
+      "fullname": "3D принтери і ЧПУ/Драйвери"
+    },
+    {
+      "name": "Екструдери, Столи",
+      "url": "/cat129-ekstryderi-stoli",
+      "parent": "/cat373-3d",
+      "subparent": "/cat63-3d-printeri",
+      "fullname": "3D принтери і ЧПУ/Екструдери, Столи"
+    },
+    {
+      "name": "Охолодження",
+      "url": "/cat139-ohlajdenie",
+      "parent": "/cat373-3d",
+      "subparent": "/cat63-3d-printeri",
+      "fullname": "3D принтери і ЧПУ/Охолодження"
+    },
+    {
+      "name": "3D пластик Monofilament",
+      "url": "/cat172-3d-plastik-monofilament",
+      "parent": "/cat373-3d",
+      "subperent": null,
+      "fullname": "3D/3D пластик Monofilament"
+    },
+    {
+      "name": "ASA",
+      "url": "/cat235-asa",
+      "parent": "/cat373-3d",
+      "subparent": "/cat172-3d-plastik-monofilament",
+      "fullname": "3D пластик Monofilament/ASA"
+    },
+    {
+      "name": "PC",
+      "url": "/cat416-pc",
+      "parent": "/cat373-3d",
+      "subparent": "/cat172-3d-plastik-monofilament",
+      "fullname": "3D пластик Monofilament/PC"
+    },
+    {
+      "name": "NYLON",
+      "url": "/cat417-nylon",
+      "parent": "/cat373-3d",
+      "subparent": "/cat172-3d-plastik-monofilament",
+      "fullname": "3D пластик Monofilament/NYLON"
+    },
+    {
+      "name": "ABS",
+      "url": "/cat202-abs",
+      "parent": "/cat373-3d",
+      "subparent": "/cat172-3d-plastik-monofilament",
+      "fullname": "3D пластик Monofilament/ABS"
+    },
+    {
+      "name": "PLA",
+      "url": "/cat203-pla",
+      "parent": "/cat373-3d",
+      "subparent": "/cat172-3d-plastik-monofilament",
+      "fullname": "3D пластик Monofilament/PLA"
+    },
+    {
+      "name": "coPET",
+      "url": "/cat204-copet",
+      "parent": "/cat373-3d",
+      "subparent": "/cat172-3d-plastik-monofilament",
+      "fullname": "3D пластик Monofilament/coPET"
+    },
+    {
+      "name": "HIPS",
+      "url": "/cat205-hips",
+      "parent": "/cat373-3d",
+      "subparent": "/cat172-3d-plastik-monofilament",
+      "fullname": "3D пластик Monofilament/HIPS"
+    },
+    {
+      "name": "ELASTAN",
+      "url": "/cat206-elastan",
+      "parent": "/cat373-3d",
+      "subparent": "/cat172-3d-plastik-monofilament",
+      "fullname": "3D пластик Monofilament/ELASTAN"
+    },
+    {
+      "name": "SAN",
+      "url": "/cat226-san",
+      "parent": "/cat373-3d",
+      "subparent": "/cat172-3d-plastik-monofilament",
+      "fullname": "3D пластик Monofilament/SAN"
+    },
+    {
+      "name": "PET",
+      "url": "/cat233-pet",
+      "parent": "/cat373-3d",
+      "subparent": "/cat172-3d-plastik-monofilament",
+      "fullname": "3D пластик Monofilament/PET"
+    },
+    {
+      "name": "PBT",
+      "url": "/cat234-pbt",
+      "parent": "/cat373-3d",
+      "subparent": "/cat172-3d-plastik-monofilament",
+      "fullname": "3D пластик Monofilament/PBT"
+    },
+    {
+      "name": "3D пластик Plexiwire Filament",
+      "url": "/cat228-3d-plastik-plexiwire-filament",
+      "parent": "/cat373-3d",
+      "subperent": null,
+      "fullname": "3D/3D пластик Plexiwire Filament"
+    },
+    {
+      "name": "ABS",
+      "url": "/cat270-abs",
+      "parent": "/cat373-3d",
+      "subparent": "/cat228-3d-plastik-plexiwire-filament",
+      "fullname": "3D пластик Plexiwire Filament/ABS"
+    },
+    {
+      "name": "ABS+",
+      "url": "/cat231-3d-plastik-abs-plus",
+      "parent": "/cat373-3d",
+      "subparent": "/cat228-3d-plastik-plexiwire-filament",
+      "fullname": "3D пластик Plexiwire Filament/ABS+"
+    },
+    {
+      "name": "PLA",
+      "url": "/cat229-pla",
+      "parent": "/cat373-3d",
+      "subparent": "/cat228-3d-plastik-plexiwire-filament",
+      "fullname": "3D пластик Plexiwire Filament/PLA"
+    },
+    {
+      "name": "FLEX",
+      "url": "/cat341-flex",
+      "parent": "/cat373-3d",
+      "subparent": "/cat228-3d-plastik-plexiwire-filament",
+      "fullname": "3D пластик Plexiwire Filament/FLEX"
+    },
+    {
+      "name": "NYLON",
+      "url": "/cat230-nylon",
+      "parent": "/cat373-3d",
+      "subparent": "/cat228-3d-plastik-plexiwire-filament",
+      "fullname": "3D пластик Plexiwire Filament/NYLON"
+    },
+    {
+      "name": "3D пластик eSUN",
+      "url": "/cat418-3d-plastik-esun",
+      "parent": "/cat373-3d",
+      "subperent": null,
+      "fullname": "3D/3D пластик eSUN"
+    },
+    {
+      "name": "Термопластик полікапролактон для ліплення",
+      "url": "/cat176-termoplastik-polikaprolakton-dlya-lepki",
+      "parent": "/cat373-3d",
+      "subperent": null,
+      "fullname": "3D/Термопластик полікапролактон для ліплення"
+    },
+    {
+      "name": "3D пластик LBL",
+      "url": "/cat430-3d-plastik-lbl",
+      "parent": "/cat373-3d",
+      "subperent": null,
+      "fullname": "3D/3D пластик LBL"
+    },
+    {
+      "name": "Інше",
+      "url": "/cat8-rochee",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Інше"
+    },
+    {
+      "name": "Література",
+      "url": "/cat71-literatyra",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Література"
+    },
+    {
+      "name": "Знижені в ціні товари",
+      "url": "/cat17-znijeni-v-cini-tovari",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Знижені в ціні товари"
+    },
+    {
+      "name": "Архівні товари",
+      "url": "/cat134-arhivnie-tovari",
+      "parent": null,
+      "subparent": null,
+      "fullname": "Архівні товари"
+    }
+  ]
+}
