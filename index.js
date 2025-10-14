@@ -47,7 +47,7 @@ async function parseCategories() {
               url: subSubLink.attr("href").trim(),
               parent: category.url,
               subparent: subCategory.url,
-              fullname: `${subCategory.name}/${subSubLink.text().trim()}`
+              fullname: `${subCategory.fullname}/${subSubLink.text().trim()}`
             };
 
             db.data.categories.push(subSubCategory);
@@ -57,7 +57,6 @@ async function parseCategories() {
     }
     
 })
-await db.write()
 }
   
 
@@ -66,4 +65,5 @@ async function getProductsList() {
   
 }
 
+await parseCategories()
 await db.write()
