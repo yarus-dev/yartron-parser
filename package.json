@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "categories": "node parse-categories.js",
+    "products": "node parse-products.js"
   },
   "repository": {
     "type": "git",

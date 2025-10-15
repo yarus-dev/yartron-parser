@@ -58,12 +58,6 @@ async function parseCategories() {
     
 })
 }
-  
-
-
-async function getProductsList() {
-  
-}
 
 await parseCategories()
 await db.write()
