@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "categories": "node parse-categories.js",
-    "products": "node parse-products.js"
+    "products": "node parse-products.js",
+    "info": "node prase-product-info.js"
   },
   "repository": {
     "type": "git",
