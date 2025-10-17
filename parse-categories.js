@@ -41,13 +41,14 @@ async function parseCategories() {
         if ($(subElem).find("ul").length > 0) {
           $(subElem).find("ul").first().children("li").each((k, subSubElem) => {
             const subSubLink = $(subSubElem).find("a").first();
-
+            
+            console.log(`${category.name}/${subCategory.name}/${subSubLink.text().trim()}`)
             const subSubCategory = {
               name: subSubLink.text().trim(),
               url: subSubLink.attr("href").trim(),
               parent: category.url,
               subparent: subCategory.url,
-              fullname: `${subCategory.fullname}/${subSubLink.text().trim()}`
+              fullname: `${category.name}/${subCategory.name}/${subSubLink.text().trim()}`
             };
 
             db.data.categories.push(subSubCategory);
